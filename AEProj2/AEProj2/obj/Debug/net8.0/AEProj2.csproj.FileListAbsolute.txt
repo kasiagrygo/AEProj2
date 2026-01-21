@@ -1,0 +1,14 @@
+C:\Users\OEM\source\repos\AEProj2\AEProj2\bin\Debug\net8.0\AEProj2.exe
+C:\Users\OEM\source\repos\AEProj2\AEProj2\bin\Debug\net8.0\AEProj2.deps.json
+C:\Users\OEM\source\repos\AEProj2\AEProj2\bin\Debug\net8.0\AEProj2.runtimeconfig.json
+C:\Users\OEM\source\repos\AEProj2\AEProj2\bin\Debug\net8.0\AEProj2.dll
+C:\Users\OEM\source\repos\AEProj2\AEProj2\bin\Debug\net8.0\AEProj2.pdb
+C:\Users\OEM\source\repos\AEProj2\AEProj2\obj\Debug\net8.0\AEProj2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OEM\source\repos\AEProj2\AEProj2\obj\Debug\net8.0\AEProj2.AssemblyInfoInputs.cache
+C:\Users\OEM\source\repos\AEProj2\AEProj2\obj\Debug\net8.0\AEProj2.AssemblyInfo.cs
+C:\Users\OEM\source\repos\AEProj2\AEProj2\obj\Debug\net8.0\AEProj2.csproj.CoreCompileInputs.cache
+C:\Users\OEM\source\repos\AEProj2\AEProj2\obj\Debug\net8.0\AEProj2.dll
+C:\Users\OEM\source\repos\AEProj2\AEProj2\obj\Debug\net8.0\refint\AEProj2.dll
+C:\Users\OEM\source\repos\AEProj2\AEProj2\obj\Debug\net8.0\AEProj2.pdb
+C:\Users\OEM\source\repos\AEProj2\AEProj2\obj\Debug\net8.0\AEProj2.genruntimeconfig.cache
+C:\Users\OEM\source\repos\AEProj2\AEProj2\obj\Debug\net8.0\ref\AEProj2.dll
